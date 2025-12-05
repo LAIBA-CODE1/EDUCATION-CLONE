@@ -1,0 +1,64 @@
+
+    
+body{
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+}
+.n{
+    overflow-x: hidden;
+    
+}
+
+
+
+
+@media (min-width:1199px) and (max-width: 1400px) {
+  
+    .list-none  {
+        font-size: 20px;
+    }
+    .h-64  {
+        padding-top: 100px;
+       
+    }
+    .u{
+        font-size: 19px;
+    }
+    .a{
+        font-weight: bold;
+    }
+    .hi{
+        padding-top: 10px;
+        font-size: 18px;
+    }
+    .logo img{
+        width: 190px;
+    }
+    .z{
+      
+    }
+    .distance{
+        padding-left: 40px;
+        gap: 30px;
+        font-size: 20px;
+    }
+    .b{
+        font-size: 40px;
+    }
+    .c{
+        font-size: 18px;
+    }
+    .d{
+        font-size: 40px;
+        align-items: center;
+    }
+    .e{
+        font-size: 18px;
+    }
+    
+
+
+
+
+}
