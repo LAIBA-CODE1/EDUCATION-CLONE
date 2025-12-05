@@ -35,7 +35,7 @@ body{
     .logo img{
         width: 190px;
     }
-    .z{
+    .x{ 
       
     }
     .distance{
@@ -61,4 +61,18 @@ body{
 
 
 
+}
+.x{ 
+    font-size: 20px;
+}
+.en{
+    font-size: 25px;
+    font-weight: bold;
+}
+.em{
+    font-size: 18px;
+    
+}
+.bol{
+    font-size: 20px;
 }
